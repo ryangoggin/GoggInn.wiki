@@ -62,7 +62,7 @@ store = {
     // if current user IS NOT the spot owner
     spot: {
       [bookingId]: {
-        bookingData(only spot id and start/end dates),
+        bookingData, //only spot id and start/end dates
       },
      // if current user IS the spot owner
      spot: {
@@ -70,7 +70,7 @@ store = {
         Guest: {
           guestData, 
         },
-        bookingData(all bookingData if not owner in addtion to guest's user id, booking id, and createdAt/updatedAt),
+        bookingData, //all bookingData if not owner in addtion to guest's user id, booking id, and createdAt/updatedAt
       },
       optionalOrderedList: [],
     },
