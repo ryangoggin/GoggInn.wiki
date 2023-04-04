@@ -49,24 +49,24 @@
 
 ### Viewing Spots
 
-* As a logged in user, I want to be able to view all Posts from myself and my friends.
-  * When I'm on the `/` page or a user's profile page '/:userId':
-    * I can view all my and my friends' posts starting from the most recent at the top.
-      * So that I can read and interact with the thoughts of my friends.
+* As a logged in or logged out user, I want to be able to view all Spots.
+  * When I'm on the `/` page:
+    * I can view all spots in a grid.
+      * So that I can read the spots on the app.
 
-* As a logged in user, I want to be able to view a specific post's associated Comments and Likes.
-  * When I'm on the `/` page or a user's profile page '/:userId':
-    * I can view the content of each Post in the feed, as well as the associated Comments and Likes.
-      * So that I can read and interact with the thoughts of my friends, and support their thoughts with my Like and add my own thoughts in the Comments.
+* As a logged in user, I want to be able to view a specific spot's details.
+  * When I'm on the `/` page I can click on a spot to navigate to that spot's details page '/spots/:userId':
+    * I can view the description, images, and reviews of each Spot.
+      * So that I can read and interact with the spots of other users.
 
-### Updating Posts
+### Updating Spots
 
-* As a logged in user, I want to be able to edit my Posts by clicking an Edit button associated with the Post in the feed.
-  * When I'm on the `/` page or my profile page '/:currentUserId':
-    * I can click "Edit" to make permanent changes to Posts I have posted.
-      * So that I can fix any errors I make in my Posts.
+* As a logged in user, I want to be able to edit my Spots.
+  * When I'm on the `/` page:
+    * I can click the 'Manage Spots' button in the profile menu to navigate to `/spots/current` and clicking 'Update' on a spot to navigate to the update spot form at `/spots/:spotId/edit`.
+      * So that I can update the info or fix any errors I make in my Spots.
 
-### Deleting Posts
+### Deleting Spots
 
 * As a logged in user, I want to be able to delete my Posts by clicking a Delete button associated with the Post anywhere that Post appears.
   * When I'm on the `/` page or my profile page '/:currentUserId':
