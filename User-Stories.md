@@ -68,14 +68,14 @@
 
 ### Deleting Spots
 
-* As a logged in user, I want to be able to delete my Posts by clicking a Delete button associated with the Post anywhere that Post appears.
-  * When I'm on the `/` page or my profile page '/:currentUserId':
-    * I can click "Delete" to permanently delete a Post I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+* As a logged in user, I want to be able to delete my Spots.
+  * When I'm on the `/` page:
+    * I can click the 'Manage Spots' button in the profile menu to navigate to `/spots/current` and clicking 'Delete' on a Spot to open the delete modal for that Spot.
+      * So that I can easily delete the Spot if I no longer own or wish to rent out my spot.
 
 ## Reviews
 
-### Create Comment
+### Create Review
 
 * As a logged in user, I want to be able to post new Reviews on Spots I see.
   * When I'm on the spot details page for a spot I do not own and haven't already reviewed 'spots/:spotId':
