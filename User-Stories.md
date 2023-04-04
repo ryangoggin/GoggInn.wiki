@@ -77,28 +77,21 @@
 
 ### Create Review
 
-* As a logged in user, I want to be able to post new Reviews on Spots I see.
-  * When I'm on the spot details page for a spot I do not own and haven't already reviewed 'spots/:spotId':
+* As a logged in user, I want to be able to post new Reviews on Spots I've stayed at.
+  * When I'm on the spot details page `/spots/:spotId` for a spot I do not own and haven't already reviewed:
     * I can click 'Post Your Review' and fill out the new Review modal to create a new Review.
       * So that I can share my thoughts on the spot with other users.
 
-### Viewing Comments
+### Viewing Reviews
 
-* As a logged in user, I want to be able to view all Comments from myself and my friends on Posts I can see.
-  * When I'm on the `/` page or a user's profile page '/:userId':
-    * I can view all my and my friends' Comments on their associated Posts.
-      * So that I can read and interact with the thoughts of my friends.
+* As a logged in user, I want to be able to view all Reviews for a Spot.
+  * When I'm on the `/spots/:spotId` page:
+    * I can view all the Reviews on the associated Spot.
+      * So that I can read and learn about what other users think of the Spot.
 
-### Updating Comments
+### Deleting Reviews
 
-* As a logged in user, I want to be able to edit my Comments by clicking an Edit button associated with the Comment in the feed.
-  * When I'm on the `/` page or a user's profile page '/:userId':
-    * I can click "Edit" to make permanent changes to Comments I have posted.
-      * So that I can fix any errors I make in my Comments.
-
-### Deleting Comments
-
-* As a logged in user, I want to be able to delete my Comments by clicking a Delete button associated with the Comment anywhere that Comment appears.
-  * When I'm on the `/` page or a user's profile page '/:userId':
-    * I can click "Delete" to permanently delete a Comment I have posted.
+* As a logged in user, I want to be able to delete my Reviews by clicking a Delete button associated with the Review on the Spot's details page.
+  * When I'm on the `/spots/:spotId` page:
+    * I can click "Delete" to open a modal to permanently delete a Review I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
